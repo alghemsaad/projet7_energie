@@ -1,0 +1,4 @@
+household_power_consumption.txthousehold_power_consumption.txt
+*.orc
+*.parquet
+household_power_consumption.txt
